@@ -71,8 +71,8 @@ const Footer = () => {
         <div className="sm:flex sm:items-center sm:justify-between">
           <span className="text-sm text-gray-500 sm:text-center dark:text-gray-400">
             © 2024{" "}
-            <a href="https://github.com/MrAlaminH" className="hover:underline">
-              Alamin H
+            <a href="https://github.com/Phoenix-dev11" className="hover:underline">
+              Thomson L
             </a>
             . All Rights Reserved.
           </span>
